@@ -1,0 +1,10 @@
+.github/instructions
+*.jks
+*.crt
+*.csr
+*.key
+*-key
+ca-cert
+ca-key
+*_creds
+*.srl
