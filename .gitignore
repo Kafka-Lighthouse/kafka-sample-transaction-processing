@@ -8,3 +8,6 @@ ca-cert
 ca-key
 *_creds
 *.srl
+.env
+.vscode
+cert_generation.log

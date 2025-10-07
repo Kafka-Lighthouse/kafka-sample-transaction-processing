@@ -33,5 +33,20 @@ A microservice-based financial application using Kafka for event streaming.
 ### Getting Started
 
 1. Clone this repository
-2. Run `docker-compose up -d` to start Kafka and related services
-3. Follow the README in each service directory for further instructions
+
+## Prerequisites
+- OpenSSL 1.1.1 or higher
+- Java keytool (JDK 11+)
+- Bash
+
+## Usage
+
+### Set Environment Variables
+
+Copy .env.example and rename it to .env
+
+### Run Script
+```bash
+bash ssl_setup.sh
+```
+
